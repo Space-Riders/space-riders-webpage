@@ -3,36 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Space Riders – A Game in Development</title>
-<meta name="description" content="Space Riders is a game in development. The platforms and the release date come later.">
-<meta name="theme-color" content="#f4f5fa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0d17" media="(prefers-color-scheme: dark)">
+<title>Space Riders – Hover-Car Racing Through Fourteen Worlds</title>
+<meta name="description" content="Space Riders is a hover-car racing game in development for the web, iPhone and iPad: switch lanes, run the green gates, grab power-ups and race your friends through fourteen worlds.">
+<meta name="theme-color" content="#060816">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Space Riders">
-<meta property="og:description" content="A game in development.">
+<meta property="og:description" content="Hover-car racing through fourteen worlds. In development for the web, iPhone and iPad.">
+<meta property="og:url" content="https://space-riders.github.io/space-riders-webpage/">
+<meta property="og:image" content="https://space-riders.github.io/space-riders-webpage/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="images/bay-wide.webp" media="(min-aspect-ratio: 3/4)">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <nav class="topbar" aria-label="Main">
 <div class="wrap">
-<a class="brand" href="./"><img src="favicon.png" width="26" height="26" alt=""><span>Space Riders</span></a>
-<a class="support-link" href="support.html">Support</a>
+<a class="brand" href="./"><img src="favicon.png" width="32" height="32" alt="">Space Riders</a>
+<div class="links"><a href="#play">How it plays</a><a href="#worlds">Worlds</a><a href="#collect">Collect</a><a href="#online">Race online</a><a href="support.html">Support</a></div>
 </div>
 </nav>
 
-<header class="wrap hero">
-<p class="eyebrow">In development</p>
-<h1>Space Riders</h1>
-<p class="line">A game, on its way. The platforms and the release date are announced here first.</p>
-<p class="cta"><span class="badge">Coming soon</span></p>
+<header class="hero">
+<picture>
+<source media="(max-aspect-ratio: 3/4)" srcset="images/bay-tall.webp">
+<img src="images/bay-wide.webp" width="1920" height="1085" alt="A hover car and its driver on the glowing launch pad of a space hangar, the doors open on Earth">
+</picture>
+<div class="wrap">
+<div>
+<h1 class="logo">SPACE<br>RIDERS</h1>
+<p class="line">Hover-car racing through fourteen worlds. Switch lanes, run the green gates, grab power-ups and ride the loops, from Orbit Highway to Candy Land.</p>
+</div>
+<aside class="glass status" aria-label="Release">
+<b>Status</b>
+<strong>In development</strong>
+<p>Coming to the web, iPhone and iPad. The release date is announced here first.</p>
+<div class="plats"><span>Web browser</span><span>iPhone</span><span>iPad</span></div>
+<a class="btn" href="support.html">Get in touch</a>
+</aside>
+</div>
 </header>
 
-<main class="wrap">
-<section class="closing" aria-labelledby="follow-title">
-<p class="eyebrow">Say hello</p>
-<h2 id="follow-title">Questions or ideas?</h2>
-<p class="line">Write to <a href="mailto:mateoas@icloud.com">mateoas@icloud.com</a>, or send a bug report or a feature request from the <a href="support.html#send-feedback">support page</a>.</p>
+<main>
+<section id="play">
+<div class="wrap">
+<h2>Lights go green. Go.</h2>
+<p class="lede">Every race starts on the grid: hit up the moment the lights turn green for a launch boost. Then it is three moves and a lot of nerve.</p>
+<div class="play">
+<div class="glass shot"><img src="images/race-orbit2.webp" width="1280" height="720" loading="lazy" alt="A hover car on the start line of Orbit Highway, three green lights above the road and Earth behind"></div>
+<ul class="steps">
+<li class="glass"><kbd>←</kbd><b>Change lanes</b><span>Swipe or tap left and right to dodge traffic.</span></li>
+<li class="glass"><kbd>↑</kbd><b>Jump</b><span>Amber arrows mean jump. Clear pits, rocks and broken bridges.</span></li>
+<li class="glass"><kbd>◆</kbd><b>Run the green gates</b><span>Colour gates block the road. Green lets you through.</span></li>
+</ul>
+</div>
+<ul class="powers" aria-label="Power-ups">
+<li class="glass"><img src="images/power-shield.webp" width="256" height="256" loading="lazy" alt=""><b>Shield</b></li>
+<li class="glass"><img src="images/power-magnet.webp" width="256" height="256" loading="lazy" alt=""><b>Coin magnet</b></li>
+<li class="glass"><img src="images/power-double.webp" width="256" height="256" loading="lazy" alt=""><b>Double coins</b></li>
+<li class="glass"><img src="images/power-jump.webp" width="256" height="256" loading="lazy" alt=""><b>Super jump</b></li>
+<li class="glass"><img src="images/power-air.webp" width="256" height="256" loading="lazy" alt=""><b>Double jump</b></li>
+<li class="glass"><img src="images/power-fly.webp" width="256" height="256" loading="lazy" alt=""><b>Jetpack</b></li>
+<li class="glass"><img src="images/power-ufo.webp" width="256" height="256" loading="lazy" alt=""><b>UFO ride</b></li>
+<li class="glass"><img src="images/power-clone.webp" width="256" height="256" loading="lazy" alt=""><b>Clone</b></li>
+</ul>
+</div>
+</section>
+
+<section class="worlds" id="worlds">
+<div class="wrap">
+<div class="rail-head">
+<div>
+<h2>Fourteen worlds, one road</h2>
+<p class="lede">Each world bends the rules a little: ice that slides, rain that hides the traffic, lava rocks that fall from the sky.</p>
+</div>
+<div class="railnav"><button type="button" id="prev" aria-label="Previous worlds">‹</button><button type="button" id="next" aria-label="Next worlds">›</button></div>
+</div>
+<ul class="rail" id="rail" tabindex="0" aria-label="Worlds">
+<li><img src="images/world-earth.webp" width="375" height="812" loading="lazy" alt=""><div><b>Sunset Strip</b><small>The city at dusk</small></div></li>
+<li><img src="images/world-orbit.webp" width="375" height="812" loading="lazy" alt=""><div><b>Orbit Highway</b><small>Above the Earth</small></div></li>
+<li><img src="images/world-rain.webp" width="375" height="812" loading="lazy" alt=""><div><b>Neon Rain</b><small>Heavy traffic</small></div></li>
+<li><img src="images/world-ice.webp" width="375" height="812" loading="lazy" alt=""><div><b>Aurora Ice</b><small>The car slides</small></div></li>
+<li><img src="images/world-sea.webp" width="375" height="812" loading="lazy" alt=""><div><b>Deep Sea Tunnel</b><small>Low visibility</small></div></li>
+<li><img src="images/world-stadium.webp" width="375" height="812" loading="lazy" alt=""><div><b>Football Stadium</b><small>Double boost</small></div></li>
+<li><img src="images/world-brain.webp" width="375" height="812" loading="lazy" alt=""><div><b>Inside the Brain</b><small>Tricks and rule flips</small></div></li>
+<li><img src="images/world-candy.webp" width="375" height="812" loading="lazy" alt=""><div><b>Candy Land</b><small>Bouncy jumps</small></div></li>
+<li><img src="images/world-volcano.webp" width="375" height="812" loading="lazy" alt=""><div><b>Volcano Bridge</b><small>Falling lava rocks</small></div></li>
+<li><img src="images/world-cloud.webp" width="375" height="812" loading="lazy" alt=""><div><b>Cloud City</b><small>Broken bridges</small></div></li>
+<li><img src="images/world-pixel.webp" width="375" height="812" loading="lazy" alt=""><div><b>Pixel World</b><small>Mind the pits</small></div></li>
+<li><img src="images/world-jungle.webp" width="375" height="812" loading="lazy" alt=""><div><b>Jungle Temple</b><small>Crumbling causeway</small></div></li>
+<li><img src="images/world-farm.webp" width="375" height="812" loading="lazy" alt=""><div><b>Sunny Farm</b><small>Hay bales and tractors</small></div></li>
+<li><img src="images/world-xmas.webp" width="375" height="812" loading="lazy" alt=""><div><b>Christmas Village</b><small>Presents in the road</small></div></li>
+</ul>
+</div>
+</section>
+
+<section id="collect">
+<div class="wrap">
+<h2>Collect, complete, climb</h2>
+<p class="lede">Coins from every run go into the vending machine. Every go is a new ride or a new driver.</p>
+<div class="grid3">
+<article class="glass card"><img src="images/race-rain1.webp" width="1280" height="720" loading="lazy" alt="A hover car collecting gold coins on a neon city street"><h3>The vending machine</h3><p>100 coins a go. Win hover cars, bikes, boards and stranger rides, and the drivers to ride them.</p></article>
+<article class="glass card"><img src="images/race-ice1.webp" width="1280" height="720" loading="lazy" alt="A hover car on an icy road under green northern lights"><h3>Missions</h3><p>Daily jobs and all-time goals. Every finished mission pays coins and season XP.</p></article>
+<article class="glass card"><img src="images/race-candy1.webp" width="1280" height="720" loading="lazy" alt="A hover car on a pink sprinkled road in Candy Land"><h3>Season Pass</h3><p>Every metre you drive earns season XP. Climb the tiers and unlock new rewards.</p></article>
+</div>
+</div>
+</section>
+
+<section class="online" id="online">
+<div class="wrap race">
+<div>
+<h2>Race real people</h2>
+<p class="lede">Online races, straight from the home screen.</p>
+<ul>
+<li><b>Quick Match</b>: you are paired with whoever is looking right now, in Sudden Death or 3 Lives.</li>
+<li><b>Rooms</b>: invite your friends to a private race.</li>
+<li><b>Weekly leaderboard</b>: one board, reset every week.</li>
+</ul>
+</div>
+<div class="glass shot"><img src="images/race-orbit5.webp" width="1280" height="720" loading="lazy" alt="A hover car racing along Orbit Highway above the Earth at sunrise"></div>
+</div>
+</section>
+
+<section class="closing" id="contact">
+<div class="wrap">
+<h2>Questions or ideas?</h2>
+<p class="lede">Write to <a href="mailto:mateoas@icloud.com">mateoas@icloud.com</a>, or send a bug report or a feature request from the support page.</p>
+<a class="btn" href="support.html#send-feedback">Open support</a>
+</div>
 </section>
 </main>
 
@@ -46,5 +147,19 @@
 <p>© 2026 Space Riders</p>
 </div>
 </footer>
+
+<script>
+// The worlds rail: the arrow buttons and the keyboard move it about one screen at a time.
+{
+    const rail = document.getElementById('rail');
+    const step = (dir) => rail.scrollBy({ left: dir * rail.clientWidth * 0.8, behavior: 'smooth' });
+    document.getElementById('prev').addEventListener('click', () => step(-1));
+    document.getElementById('next').addEventListener('click', () => step(1));
+    rail.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowRight') { event.preventDefault(); step(1); }
+        if (event.key === 'ArrowLeft') { event.preventDefault(); step(-1); }
+    });
+}
+</script>
 </body>
 </html>
